@@ -1,0 +1,97 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+.board{
+  margin: 0 auto;
+  width: 300px;
+  height: 300px;
+  grid-template-columns: 1fr 1fr 1fr;
+  display: grid;
+  grid-row-gap: 0px;
+  border: black 1px solid;
+  margin-top: 25vh;
+}
+
+.board>.box{
+  border: black 1px solid;
+  background-color: white;
+  font-size: 4em;
+  width: 100px;
+  height: 100px;
+}
+
+.box:hover{
+  cursor: pointer;
+}
+
+.x-box{
+  color: red;
+}
+
+.o-box{
+  color:blue
+}
+
+
+.overlay{
+  background-color: rgba(0,0,0,0.8);
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.room-input-modal{
+  background-color: white;
+  height: 240px;
+  width: 200px;
+  padding: 14px;
+  display: flex;
+  box-sizing: border-box;
+  flex-direction:column;
+  gap: 16px;
+}
+
+.room-input-modal>h2{
+  color: black;
+  text-align: center;
+  margin: 0;
+}
+
+.back-to-lobby-btn{
+  display: block;
+  margin: 20px auto;
+}
+
+.hidden{
+  display: none;
+}
+
+.stop-game-modal{
+   background-color: white;
+   width: 100%;
+   max-width: 500px;
+   height: 200px;
+   border-radius: 15px;
+   color: black;
+   padding: 20px;
+   box-sizing: border-box;
+}
+
+.stop-game-modal>p{
+  font-size: 20px;
+  text-align: center;
+}
